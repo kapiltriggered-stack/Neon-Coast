@@ -17,10 +17,10 @@ Cruise a neon coastal city from golden hour to midnight: drive supercars, make f
 - 🚔 **Police chases:** wanted stars, roadblocks, a helicopter, getting busted, bribes, court and prison breaks
 - 🚁 **More vehicles:** helicopters, boats and jet skis, plus flights to other places
 - ❤️ **Life sim:** make friends, go on dates, hang out, propose at the pier, get married at the Garden Chapel and move in together
-- 🎉 **Places to go:** clubs, parties, a casino, bowling, a cinema, venues and shops
+- 🎉 **Places to go:** clubs, parties, a casino, bowling, a cinema, malls, venues and shops
 - 🏠 **Property:** buy homes and spend time in them: watch TV, sleep, dance
 - 🌧️ **Weather:** storms, rain and volumetric fog
-- 📻 **Radio:** synthwave stations, and you can add your own songs
+- 📻 **Radio:** synthwave stations, and you can add your own songs and playlists
 - 📱 **Phone:** call for a ride, a mechanic or a taxi, and enter cheats
 - ☁️ **Cloud save:** sign in with Google and your progress follows you to any device
 
